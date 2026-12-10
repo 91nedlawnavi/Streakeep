@@ -98,12 +98,12 @@ After personal validation, decide the initial public compatibility scope, choose
 
 ## Current checkpoint
 
-Session 1 build complete. The setup screen reports TikTok availability and the Streakeep Accessibility service state. The Gradle wrapper build and lint passed, and the debug APK signature verified. Build 0.1.0 targets Android 16 (API 36) and is available at `app/build/outputs/apk/debug/app-debug.apk`.
+Session 1 is complete. The setup screen reports TikTok availability and the Streakeep Accessibility service state. The Gradle wrapper build and lint passed, and the debug APK signature verified. Build 0.1.0 targets Android 16 (API 36) and is available at `app/build/outputs/apk/debug/app-debug.apk`.
 
 The signed debug APK is also available for download from the Session 1 prerelease. [Streakeep 0.1.0](https://github.com/91nedlawnavi/Streakeep/releases/tag/v0.1.0)
 
 On an Android 16 emulator, the APK installed and opened, the setup button opened Android Accessibility settings, and the status changed when the service was turned on or off. TikTok availability was checked with no TikTok installed and with test packages for both supported TikTok package IDs.
 
-Play Protect initially blocked direct installation on the target phone with “App blocked to protect your device” and a sensitive-data warning. The APK has since been installed and opened on the phone. Streakeep showed **On** after the Accessibility service was enabled.
+Play Protect initially blocked direct installation on the target phone with “App blocked to protect your device” and a sensitive-data warning. The APK has since been installed and opened on the phone. The phone check confirmed **TikTok Available** and that the Accessibility row reflected **On**, **Off**, and **On** as the service was toggled.
 
-**Next session.** Finish the Session 1 phone check. Confirm TikTok shows **Available**, turn the Streakeep service off and confirm **Off** in the app, then turn it back on and confirm **On**. After those checks pass, continue to Session 2 and inspect an existing English TikTok conversation.
+**Next session.** Session 2 starts with inspecting an existing English TikTok conversation on the target phone for a stable recipient identifier and a recognizable composer.

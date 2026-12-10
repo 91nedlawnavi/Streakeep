@@ -27,7 +27,7 @@ The APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
 
 Download `streakeep-0.1.0-debug.apk` from the release's **Assets** to your computer. [GitHub Releases](https://github.com/91nedlawnavi/Streakeep/releases/tag/v0.1.0)
 
-Use USB installation for the target phone check. Play Protect blocked direct installation of the downloaded APK with its sensitive-data warning. [Google's explanation of the warning](https://developers.google.com/android/play-protect/warning-dev-guidance#app_blocked_to_protect_your_device)
+Use USB installation for the target phone check. Play Protect blocked direct installation of the downloaded APK with its sensitive-data warning. [Google's explanation of the warning](https://developers.google.com/android/play-protect/warning-dev-guidance#app-blocked)
 
 Enable USB debugging, connect and unlock the phone, and approve the debugging prompt. Once `adb devices` lists the phone as `device`, run `adb install -r streakeep-0.1.0-debug.apk` from the download directory. For a local build, use `app/build/outputs/apk/debug/app-debug.apk` from the repo root. [Android device setup](https://developer.android.com/studio/run/device)
 

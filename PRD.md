@@ -100,4 +100,6 @@ After personal validation, decide the initial public compatibility scope, choose
 
 Session 1 build complete. The setup screen reports TikTok availability and the Streakeep Accessibility service state. The Gradle wrapper build and lint passed, and the debug APK signature verified. Build 0.1.0 targets Android 16 (API 36) and is available at `app/build/outputs/apk/debug/app-debug.apk`.
 
+On an Android 16 emulator, the APK installed and opened, the setup button opened Android Accessibility settings, and the status changed when the service was turned on or off. TikTok availability was checked with no TikTok installed and with test packages for both supported TikTok package IDs.
+
 **Next session.** Finish the Session 1 check on the target Android 16 phone using the README. Once the phone shows the correct TikTok and Accessibility states, continue to Session 2 and inspect an existing English TikTok conversation.

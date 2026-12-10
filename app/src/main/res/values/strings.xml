@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Streakeep</string>
+    <string name="tiktok">TikTok</string>
+    <string name="tiktok_available">Available</string>
+    <string name="tiktok_unavailable">Unavailable. Install or enable TikTok on this phone.</string>
+    <string name="accessibility">Accessibility</string>
+    <string name="accessibility_on">On</string>
+    <string name="accessibility_off">Off. Select Streakeep in Android Accessibility settings and turn it on.</string>
+    <string name="accessibility_description">Enables Streakeep\'s Accessibility service. This setup build checks whether the service is on.</string>
+    <string name="open_accessibility_settings">Open Accessibility settings</string>
+    <string name="open_settings_manually">Open Accessibility from the Android Settings app.</string>
+</resources>

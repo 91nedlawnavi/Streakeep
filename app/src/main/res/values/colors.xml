@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface">#F2F7F3</color>
+    <color name="card">#FFFFFF</color>
+    <color name="card_border">#D7E5DC</color>
+    <color name="ink">#192B26</color>
+    <color name="secondary_ink">#3D5048</color>
+    <color name="accent">#17574A</color>
+</resources>

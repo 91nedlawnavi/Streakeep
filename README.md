@@ -10,7 +10,28 @@ The first build targets one phone running Android 16 with TikTok in English and 
 
 [PRD.md](PRD.md) holds the product requirements, build sessions, phone checks, and current checkpoint. Start there when picking up development.
 
-The app and APK are pending. Public release and license selection come after personal validation.
+Version 0.1.0 is the setup build. It checks whether TikTok is available and whether the Streakeep Accessibility service is on. Public release and license selection come after personal validation.
+
+## Build the debug APK
+
+Set `JAVA_HOME` to a JDK 17 installation and `ANDROID_HOME` to the Android SDK directory. Install Android SDK Platform 36, Build-Tools 35.0.0, and Platform-Tools from Android Studio's SDK Manager or with the SDK command-line tools. Add the SDK's command-line tools and `platform-tools` directories to your `PATH` to use `sdkmanager` and `adb`.
+
+```sh
+sdkmanager "platforms;android-36" "build-tools;35.0.0" "platform-tools"
+./gradlew :app:assembleDebug
+```
+
+The APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
+
+## Install and check setup on Android 16
+
+1. Enable USB debugging on the phone. Connect it over USB, unlock it, and approve the debugging prompt. Run `adb devices` and confirm it lists the phone as `device`. [Android device setup](https://developer.android.com/studio/run/device)
+2. Run `adb install -r app/build/outputs/apk/debug/app-debug.apk` from the repo root, then open **Streakeep** on the phone.
+3. Confirm the TikTok row says **Available** when TikTok is installed and enabled.
+4. Tap **Open Accessibility settings**, select **Streakeep**, and turn the service on. Return to the app and confirm the Accessibility row says **On**.
+5. Turn the service off, return to Streakeep, and confirm the row says **Off**. Turn it back on and confirm the row returns to **On**.
+
+If Android displays a restricted-setting message, open **Settings → Apps → Streakeep**, then use **Allow restricted settings** in the overflow menu if it is available. [Android Help](https://support.google.com/android/answer/12623953)
 
 ## Constraints
 

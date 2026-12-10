@@ -98,6 +98,6 @@ After personal validation, decide the initial public compatibility scope, choose
 
 ## Current checkpoint
 
-Requirements agreed. The repository contains the README and this PRD. Development and phone validation have yet to begin.
+Session 1 build complete. The setup screen reports TikTok availability and the Streakeep Accessibility service state. The Gradle wrapper build and lint passed, and the debug APK signature verified. Build 0.1.0 targets Android 16 (API 36) and is available at `app/build/outputs/apk/debug/app-debug.apk`.
 
-**Next session.** Session 1, install the app shell. Start a new Codex session with “Read `PRD.md` and continue from the current checkpoint.”
+**Next session.** Finish the Session 1 check on the target Android 16 phone using the README. Once the phone shows the correct TikTok and Accessibility states, continue to Session 2 and inspect an existing English TikTok conversation.

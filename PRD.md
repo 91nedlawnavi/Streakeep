@@ -104,6 +104,6 @@ The signed debug APK is also available for download from the Session 1 prereleas
 
 On an Android 16 emulator, the APK installed and opened, the setup button opened Android Accessibility settings, and the status changed when the service was turned on or off. TikTok availability was checked with no TikTok installed and with test packages for both supported TikTok package IDs.
 
-The target phone check stopped at APK installation. Play Protect displayed “App blocked to protect your device” with a sensitive-data warning when the downloaded APK was opened. USB installation and the Accessibility check are pending.
+Play Protect initially blocked direct installation on the target phone with “App blocked to protect your device” and a sensitive-data warning. The APK has since been installed and opened on the phone. Streakeep showed **On** after the Accessibility service was enabled.
 
-**Next session.** Finish the Session 1 check on the target Android 16 phone using the README. Once the phone shows the correct TikTok and Accessibility states, continue to Session 2 and inspect an existing English TikTok conversation.
+**Next session.** Finish the Session 1 phone check. Confirm TikTok shows **Available**, turn the Streakeep service off and confirm **Off** in the app, then turn it back on and confirm **On**. After those checks pass, continue to Session 2 and inspect an existing English TikTok conversation.

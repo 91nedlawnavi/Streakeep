@@ -106,4 +106,8 @@ On an Android 16 emulator, the APK installed and opened, the setup button opened
 
 Play Protect initially blocked direct installation on the target phone with “App blocked to protect your device” and a sensitive-data warning. The APK has since been installed and opened on the phone. The phone check confirmed **TikTok Available** and that the Accessibility row reflected **On**, **Off**, and **On** as the service was toggled.
 
-**Next session.** Session 2 starts with inspecting an existing English TikTok conversation on the target phone for a stable recipient identifier and a recognizable composer.
+Session 2 preview 0.2.0 builds and installs on the OPPO Reno14 5G (CPH2737, Android 16). The English TikTok 47.9.3 build (`com.ss.android.ugc.trill`, version code 470903) exposes one editable control under `ui_slot_input_layout_redesign` in the test conversation. Its chat header opens the recipient’s profile, where `tg5` under `view_profile` exposes the `@username`. The preview uses this route for the tested TikTok version and keeps the registered handle on the phone.
+
+On the target phone, **Add chat → Inspect chat** opened the recipient’s profile and showed the username for confirmation in Streakeep. Build and lint passed.
+
+**Next session.** Finish the Session 2 phone check. Save the intended chat, verify it survives a restart, and run **Check chat** on that chat, a different chat, and the Inbox.

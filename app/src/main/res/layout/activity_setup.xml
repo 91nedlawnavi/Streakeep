@@ -57,5 +57,54 @@
                 android:text="@string/open_accessibility_settings"
                 android:textAllCaps="false" />
         </LinearLayout>
+
+        <LinearLayout
+            style="@style/SetupCard"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                style="@style/SetupHeading"
+                android:text="@string/chat_heading" />
+
+            <TextView
+                android:id="@+id/chat_status"
+                style="@style/SetupStatus" />
+
+            <TextView
+                style="@style/SetupStatus"
+                android:text="@string/chat_instructions" />
+
+            <Button
+                android:id="@+id/register_chat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:minHeight="48dp"
+                android:text="@string/add_chat"
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/check_chat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="@string/check_chat"
+                android:textAllCaps="false" />
+
+            <TextView
+                android:id="@+id/chat_result"
+                style="@style/SetupStatus"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/save_chat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="@string/save_chat"
+                android:textAllCaps="false"
+                android:visibility="gone" />
+        </LinearLayout>
+
     </LinearLayout>
 </ScrollView>

@@ -37,6 +37,14 @@ Enable USB debugging, connect and unlock the phone, and approve the debugging pr
 
 If Android displays a restricted-setting message, open **Settings → Apps → Streakeep**, then use **Allow restricted settings** in the overflow menu if it is available. [Android Help](https://support.google.com/android/answer/12623953)
 
+## Check one chat with the 0.2.0 debug build
+
+Build and install the debug APK over USB. Chat checks use the regional TikTok 47.9.3 build inspected on the Reno14 5G running Android 16.
+
+1. In Streakeep, tap **Add chat**. Open an existing one-to-one conversation in TikTok and tap **Inspect chat**.
+2. Streakeep opens the profile from that chat’s header and reads the profile’s `@username`. Confirm the username and tap **Save chat**.
+3. Reopen Streakeep and confirm the saved username is still shown. Tap **Check chat**, open the same conversation, and tap **Inspect chat**. Repeat with a different conversation and with the Inbox open to check that both are rejected.
+
 ## Constraints
 
 The phone needs to be unlocked during a run. TikTok interface changes can affect which chats and controls Streakeep can verify. A confirmed send means the new outgoing message appeared in the chat. TikTok controls streak eligibility and whether the badge updates.
